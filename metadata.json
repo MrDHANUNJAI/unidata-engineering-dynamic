@@ -1,0 +1,6 @@
+{
+  "name": "UNIDATA Engineering",
+  "description": "Reliable Engineering Solutions for Piping, Process, Hydraulic, and Structural Systems",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
